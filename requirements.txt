@@ -1,5 +1,0 @@
-aiogram==3.23.0
-SQLAlchemy==2.0.43
-aiosqlite==0.21.0
-python-dotenv==1.1.1
-greenlet>=3.2.4
